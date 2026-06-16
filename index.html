@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>饅頭蛙的世界</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Microsoft JhengHei",sans-serif;
+}
+
+body{
+    background:#f8fff0;
+    color:#333;
+}
+
+/* Header */
+header{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.4)),
+    url('https://images.unsplash.com/photo-1516934024742-b461fba47600?auto=format&fit=crop&w=1600&q=80');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:1.3rem;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 28px;
+    background:#6cc24a;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#54a537;
+}
+
+/* section */
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2.5rem;
+    margin-bottom:50px;
+    color:#3e7d2d;
+}
+
+/* about */
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:20px;
+}
+
+.about-text p{
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+/* cards */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#4e9c39;
+}
+
+/* gallery */
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:20px;
+}
+
+/* fact */
+.fact-box{
+    max-width:800px;
+    margin:auto;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.fact-box h3{
+    margin-bottom:20px;
+    color:#4e9c39;
+}
+
+.fact-btn{
+    margin-top:20px;
+    padding:10px 25px;
+    border:none;
+    background:#6cc24a;
+    color:white;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+/* footer */
+footer{
+    background:#4e9c39;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+/* mobile */
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2.8rem;
+}
+
+.about{
+    grid-template-columns:1fr;
+}
+
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="hero">
+        <h1>🐸 饅頭蛙</h1>
+        <p>圓滾滾、呆萌萌、像顆會跳的綠色饅頭</p>
+        <a href="#about" class="btn">認識饅頭蛙</a>
+    </div>
+</header>
+
+<section id="about">
+    <h2 class="section-title">關於饅頭蛙</h2>
+
+    <div class="about">
+        <img src="https://images.unsplash.com/photo-1502786129293-79981df4e689?auto=format&fit=crop&w=900&q=80">
+
+        <div class="about-text">
+            <p>
+                饅頭蛙是一種外型圓潤可愛的蛙類暱稱，
+                因為身體胖胖圓圓，看起來像剛蒸好的小饅頭而得名。
+            </p>
+
+            <br>
+
+            <p>
+                牠們通常有短短的四肢、大大的眼睛以及呆萌的表情，
+                靜止不動時常常像一顆長腳的綠色糰子，
+                深受許多兩棲動物愛好者喜愛。
+            </p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">饅頭蛙特色</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🍞 圓滾滾體型</h3>
+            <p>胖胖的身體讓牠看起來像一顆綠色饅頭。</p>
+        </div>
+
+        <div class="card">
+            <h3>👀 超大眼睛</h3>
+            <p>總是露出天然呆的可愛表情。</p>
+        </div>
+
+        <div class="card">
+            <h3>🐸 跳躍高手</h3>
+            <p>別看牠圓圓胖胖，其實跳躍能力十分優秀。</p>
+        </div>
+
+        <div class="card">
+            <h3>💚 超高人氣</h3>
+            <p>常被製作成玩偶、貼圖與各種周邊商品。</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">饅頭蛙寫真館</h2>
+
+    <div class="gallery">
+
+        <img src="https://images.unsplash.com/photo-1546527868-ccb7ee7dfa6a?auto=format&fit=crop&w=900&q=80">
+
+        <img src="https://images.unsplash.com/photo-1583212292454-1fe6229603b7?auto=format&fit=crop&w=900&q=80">
+
+        <img src="https://images.unsplash.com/photo-1577495508326-19a1b3cf65b7?auto=format&fit=crop&w=900&q=80">
+
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">今日蛙知識</h2>
+
+    <div class="fact-box">
+
+        <h3 id="fact">
+            點擊按鈕獲得有趣的蛙蛙知識！
+        </h3>
+
+        <button class="fact-btn" onclick="newFact()">
+            換一個知識
+        </button>
+
+    </div>
+</section>
+
+<footer>
+    <p>🐸 饅頭蛙的世界 © 2026</p>
+</footer>
+
+<script>
+
+const facts = [
+
+"青蛙可以透過皮膚吸收氧氣。",
+
+"有些蛙類能夠跳出自身體長20倍以上的距離。",
+
+"蛙類是判斷環境品質的重要生物指標。",
+
+"青蛙沒有尾巴，但牠們的蝌蚪時期有尾巴。",
+
+"蛙類是地球上最古老的脊椎動物之一。",
+
+"許多人喜歡把胖胖圓圓的蛙類稱作饅頭蛙。"
+
+];
+
+function newFact(){
+
+const random =
+facts[Math.floor(Math.random()*facts.length)];
+
+document.getElementById("fact").innerText =
+random;
+
+}
+
+</script>
+
+</body>
+</html>
